@@ -1,6 +1,6 @@
 # ДЗ2 — Airflow, инкрементальная загрузка и SCD2
 
-Пайплайн хранит актуальный каталог товаров и историю изменений. ДЗ1 есть, но не завершено, поэтому для ДЗ2 сделан самостоятельный небольшой пайплайн, как разрешено условием.
+Пайплайн хранит актуальный каталог товаров и историю изменений. ДЗ1 не завершено, поэтому ДЗ2 реализовано как отдельный проект.
 
 Источник — синтетические JSON-пакеты в [sample_data](sample_data): создание товаров, изменение цены, событие с опозданием и удаление. Все цены в RUB; внешние API и персональные данные не используются.
 
@@ -112,5 +112,3 @@ SELECT count(*) AS rows, count(DISTINCT event_id) AS unique_keys FROM ods.produc
 docker compose exec -T airflow-scheduler python -m src.inspect
 docker compose exec -T airflow-scheduler python -m unittest discover -s /opt/airflow/de2/tests -v
 ```
-
-Для сдачи: публичный GitHub-репозиторий с содержимым `de2` и тег **`hw2-v3`** в peer-reviewer.pro.
