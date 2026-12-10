@@ -1,0 +1,3 @@
+# Installed in a separate venv so dbt cannot change Airflow dependencies.
+dbt-core==1.9.10
+dbt-postgres==1.9.1

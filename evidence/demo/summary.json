@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-10T13:44:39.107421+00:00",
+  "runs": [
+    {
+      "step": "01_initial",
+      "batch_id": "batch_001",
+      "run_id": "demo_20261210T134349285005_01_initial",
+      "state": "success",
+      "counts": {
+        "batches": 1,
+        "raw": 3,
+        "events": 3,
+        "history": 3,
+        "current": 3
+      },
+      "uniqueness": {
+        "rows": 3,
+        "unique_keys": 3
+      },
+      "checks": {
+        "duplicate_event_id": 0,
+        "required_fields": 0,
+        "price_range": 0,
+        "allowed_category": 0,
+        "exactly_one_current_version": 0,
+        "scd2_overlaps": 0,
+        "scd2_invalid_intervals": 0,
+        "current_matches_latest_event": 0
+      }
+    },
+    {
+      "step": "02_increment",
+      "batch_id": "batch_002",
+      "run_id": "demo_20261210T134349285005_02_increment",
+      "state": "success",
+      "counts": {
+        "batches": 2,
+        "raw": 7,
+        "events": 7,
+        "history": 7,
+        "current": 3
+      },
+      "uniqueness": {
+        "rows": 7,
+        "unique_keys": 7
+      },
+      "checks": {
+        "duplicate_event_id": 0,
+        "required_fields": 0,
+        "price_range": 0,
+        "allowed_category": 0,
+        "exactly_one_current_version": 0,
+        "scd2_overlaps": 0,
+        "scd2_invalid_intervals": 0,
+        "current_matches_latest_event": 0
+      }
+    },
+    {
+      "step": "03_replay",
+      "batch_id": "batch_002",
+      "run_id": "demo_20261210T134349285005_03_replay",
+      "state": "success",
+      "counts": {
+        "batches": 2,
+        "raw": 7,
+        "events": 7,
+        "history": 7,
+        "current": 3
+      },
+      "uniqueness": {
+        "rows": 7,
+        "unique_keys": 7
+      },
+      "checks": {
+        "duplicate_event_id": 0,
+        "required_fields": 0,
+        "price_range": 0,
+        "allowed_category": 0,
+        "exactly_one_current_version": 0,
+        "scd2_overlaps": 0,
+        "scd2_invalid_intervals": 0,
+        "current_matches_latest_event": 0
+      }
+    },
+    {
+      "step": "04_bad",
+      "batch_id": "batch_bad",
+      "run_id": "demo_20261210T134349285005_04_bad",
+      "state": "failed",
+      "counts": {
+        "batches": 3,
+        "raw": 9,
+        "events": 7,
+        "history": 7,
+        "current": 3
+      },
+      "uniqueness": {
+        "rows": 7,
+        "unique_keys": 7
+      },
+      "checks": {
+        "duplicate_event_id": 0,
+        "required_fields": 0,
+        "price_range": 0,
+        "allowed_category": 0,
+        "exactly_one_current_version": 0,
+        "scd2_overlaps": 0,
+        "scd2_invalid_intervals": 0,
+        "current_matches_latest_event": 0
+      }
+    }
+  ],
+  "replay_identical": true,
+  "bad_input_did_not_change_ods": true,
+  "scd2_late_event_and_delete_verified": true
+}

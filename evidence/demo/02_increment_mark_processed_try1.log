@@ -1,0 +1,23 @@
+297a1864c377
+ INFO - ::group::Log message source details
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=de2_product_pipeline/run_id=demo_20261210T134349285005_02_increment/task_id=mark_processed/attempt=1.log
+ INFO - ::endgroup::
+[2026-12-10T13:44:14.096+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-10T13:44:14.114+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: de2_product_pipeline.mark_processed demo_20261210T134349285005_02_increment [queued]>
+[2026-12-10T13:44:14.119+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: de2_product_pipeline.mark_processed demo_20261210T134349285005_02_increment [queued]>
+[2026-12-10T13:44:14.120+0000] {taskinstance.py:2884} INFO - Starting attempt 1 of 3
+[2026-12-10T13:44:14.127+0000] {taskinstance.py:2907} INFO - Executing <Task(_PythonDecoratedOperator): mark_processed> on 2026-12-10 13:44:03.319798+00:00
+[2026-12-10T13:44:14.132+0000] {standard_task_runner.py:72} INFO - Started process 407 to run task
+[2026-12-10T13:44:14.135+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'de2_product_pipeline', 'mark_processed', 'demo_20261210T134349285005_02_increment', '--job-id', '18', '--raw', '--subdir', 'DAGS_FOLDER/product_pipeline.py', '--cfg-path', '/tmp/tmp1kx8rrva']
+[2026-12-10T13:44:14.137+0000] {standard_task_runner.py:105} INFO - Job 18: Subtask mark_processed
+[2026-12-10T13:44:14.177+0000] {task_command.py:467} INFO - Running <TaskInstance: de2_product_pipeline.mark_processed demo_20261210T134349285005_02_increment [running]> on host 297a1864c377
+[2026-12-10T13:44:14.263+0000] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='de2' AIRFLOW_CTX_DAG_ID='de2_product_pipeline' AIRFLOW_CTX_TASK_ID='mark_processed' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T13:44:03.319798+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='demo_20261210T134349285005_02_increment'
+[2026-12-10T13:44:14.263+0000] {taskinstance.py:740} INFO - ::endgroup::
+[2026-12-10T13:44:14.272+0000] {pipeline.py:207} INFO - PROGRESS committed: batch=batch_002
+[2026-12-10T13:44:14.272+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-12-10T13:44:14.281+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T13:44:14.281+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=de2_product_pipeline, task_id=mark_processed, run_id=demo_20261210T134349285005_02_increment, execution_date=20261210T134403, start_date=20261210T134414, end_date=20261210T134414
+[2026-12-10T13:44:14.348+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-10T13:44:14.363+0000] {taskinstance.py:3924} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-12-10T13:44:14.364+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

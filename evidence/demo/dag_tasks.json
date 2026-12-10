@@ -1,0 +1,409 @@
+{
+  "tasks": [
+    {
+      "class_ref": {
+        "class_name": "_PythonDecoratedOperator",
+        "module_path": "airflow.decorators.python"
+      },
+      "depends_on_past": false,
+      "doc_md": null,
+      "downstream_task_ids": [
+        "update_scd2"
+      ],
+      "end_date": null,
+      "execution_timeout": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 300
+      },
+      "extra_links": [],
+      "is_mapped": false,
+      "operator_name": "@task",
+      "owner": "de2",
+      "params": {
+        "batch_id": {
+          "__class": "airflow.models.param.Param",
+          "description": null,
+          "schema": {
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+            "type": "string"
+          },
+          "value": "batch_001"
+        }
+      },
+      "pool": "default_pool",
+      "pool_slots": 1.0,
+      "priority_weight": 1.0,
+      "queue": "default",
+      "retries": 2.0,
+      "retry_delay": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 10
+      },
+      "retry_exponential_backoff": false,
+      "start_date": "2026-01-01T00:00:00+00:00",
+      "task_display_name": "dbt_build",
+      "task_id": "dbt_build",
+      "template_fields": [
+        "templates_dict",
+        "op_args",
+        "op_kwargs"
+      ],
+      "trigger_rule": "all_success",
+      "ui_color": "#ffefeb",
+      "ui_fgcolor": "#000",
+      "wait_for_downstream": false,
+      "weight_rule": "downstream"
+    },
+    {
+      "class_ref": {
+        "class_name": "_PythonDecoratedOperator",
+        "module_path": "airflow.decorators.python"
+      },
+      "depends_on_past": false,
+      "doc_md": null,
+      "downstream_task_ids": [
+        "validate_raw"
+      ],
+      "end_date": null,
+      "execution_timeout": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 300
+      },
+      "extra_links": [],
+      "is_mapped": false,
+      "operator_name": "@task",
+      "owner": "de2",
+      "params": {
+        "batch_id": {
+          "__class": "airflow.models.param.Param",
+          "description": null,
+          "schema": {
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+            "type": "string"
+          },
+          "value": "batch_001"
+        }
+      },
+      "pool": "default_pool",
+      "pool_slots": 1.0,
+      "priority_weight": 1.0,
+      "queue": "default",
+      "retries": 2.0,
+      "retry_delay": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 10
+      },
+      "retry_exponential_backoff": false,
+      "start_date": "2026-01-01T00:00:00+00:00",
+      "task_display_name": "ingest_raw",
+      "task_id": "ingest_raw",
+      "template_fields": [
+        "templates_dict",
+        "op_args",
+        "op_kwargs"
+      ],
+      "trigger_rule": "all_success",
+      "ui_color": "#ffefeb",
+      "ui_fgcolor": "#000",
+      "wait_for_downstream": false,
+      "weight_rule": "downstream"
+    },
+    {
+      "class_ref": {
+        "class_name": "_PythonDecoratedOperator",
+        "module_path": "airflow.decorators.python"
+      },
+      "depends_on_past": false,
+      "doc_md": null,
+      "downstream_task_ids": [
+        "ingest_raw"
+      ],
+      "end_date": null,
+      "execution_timeout": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 300
+      },
+      "extra_links": [],
+      "is_mapped": false,
+      "operator_name": "@task",
+      "owner": "de2",
+      "params": {
+        "batch_id": {
+          "__class": "airflow.models.param.Param",
+          "description": null,
+          "schema": {
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+            "type": "string"
+          },
+          "value": "batch_001"
+        }
+      },
+      "pool": "default_pool",
+      "pool_slots": 1.0,
+      "priority_weight": 1.0,
+      "queue": "default",
+      "retries": 2.0,
+      "retry_delay": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 10
+      },
+      "retry_exponential_backoff": false,
+      "start_date": "2026-01-01T00:00:00+00:00",
+      "task_display_name": "init_storage",
+      "task_id": "init_storage",
+      "template_fields": [
+        "templates_dict",
+        "op_args",
+        "op_kwargs"
+      ],
+      "trigger_rule": "all_success",
+      "ui_color": "#ffefeb",
+      "ui_fgcolor": "#000",
+      "wait_for_downstream": false,
+      "weight_rule": "downstream"
+    },
+    {
+      "class_ref": {
+        "class_name": "_PythonDecoratedOperator",
+        "module_path": "airflow.decorators.python"
+      },
+      "depends_on_past": false,
+      "doc_md": null,
+      "downstream_task_ids": [],
+      "end_date": null,
+      "execution_timeout": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 300
+      },
+      "extra_links": [],
+      "is_mapped": false,
+      "operator_name": "@task",
+      "owner": "de2",
+      "params": {
+        "batch_id": {
+          "__class": "airflow.models.param.Param",
+          "description": null,
+          "schema": {
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+            "type": "string"
+          },
+          "value": "batch_001"
+        }
+      },
+      "pool": "default_pool",
+      "pool_slots": 1.0,
+      "priority_weight": 1.0,
+      "queue": "default",
+      "retries": 2.0,
+      "retry_delay": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 10
+      },
+      "retry_exponential_backoff": false,
+      "start_date": "2026-01-01T00:00:00+00:00",
+      "task_display_name": "mark_processed",
+      "task_id": "mark_processed",
+      "template_fields": [
+        "templates_dict",
+        "op_args",
+        "op_kwargs"
+      ],
+      "trigger_rule": "all_success",
+      "ui_color": "#ffefeb",
+      "ui_fgcolor": "#000",
+      "wait_for_downstream": false,
+      "weight_rule": "downstream"
+    },
+    {
+      "class_ref": {
+        "class_name": "_PythonDecoratedOperator",
+        "module_path": "airflow.decorators.python"
+      },
+      "depends_on_past": false,
+      "doc_md": null,
+      "downstream_task_ids": [
+        "validate_warehouse"
+      ],
+      "end_date": null,
+      "execution_timeout": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 300
+      },
+      "extra_links": [],
+      "is_mapped": false,
+      "operator_name": "@task",
+      "owner": "de2",
+      "params": {
+        "batch_id": {
+          "__class": "airflow.models.param.Param",
+          "description": null,
+          "schema": {
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+            "type": "string"
+          },
+          "value": "batch_001"
+        }
+      },
+      "pool": "default_pool",
+      "pool_slots": 1.0,
+      "priority_weight": 1.0,
+      "queue": "default",
+      "retries": 2.0,
+      "retry_delay": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 10
+      },
+      "retry_exponential_backoff": false,
+      "start_date": "2026-01-01T00:00:00+00:00",
+      "task_display_name": "update_scd2",
+      "task_id": "update_scd2",
+      "template_fields": [
+        "templates_dict",
+        "op_args",
+        "op_kwargs"
+      ],
+      "trigger_rule": "all_success",
+      "ui_color": "#ffefeb",
+      "ui_fgcolor": "#000",
+      "wait_for_downstream": false,
+      "weight_rule": "downstream"
+    },
+    {
+      "class_ref": {
+        "class_name": "_PythonDecoratedOperator",
+        "module_path": "airflow.decorators.python"
+      },
+      "depends_on_past": false,
+      "doc_md": null,
+      "downstream_task_ids": [
+        "dbt_build"
+      ],
+      "end_date": null,
+      "execution_timeout": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 300
+      },
+      "extra_links": [],
+      "is_mapped": false,
+      "operator_name": "@task",
+      "owner": "de2",
+      "params": {
+        "batch_id": {
+          "__class": "airflow.models.param.Param",
+          "description": null,
+          "schema": {
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+            "type": "string"
+          },
+          "value": "batch_001"
+        }
+      },
+      "pool": "default_pool",
+      "pool_slots": 1.0,
+      "priority_weight": 1.0,
+      "queue": "default",
+      "retries": 2.0,
+      "retry_delay": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 10
+      },
+      "retry_exponential_backoff": false,
+      "start_date": "2026-01-01T00:00:00+00:00",
+      "task_display_name": "validate_raw",
+      "task_id": "validate_raw",
+      "template_fields": [
+        "templates_dict",
+        "op_args",
+        "op_kwargs"
+      ],
+      "trigger_rule": "all_success",
+      "ui_color": "#ffefeb",
+      "ui_fgcolor": "#000",
+      "wait_for_downstream": false,
+      "weight_rule": "downstream"
+    },
+    {
+      "class_ref": {
+        "class_name": "_PythonDecoratedOperator",
+        "module_path": "airflow.decorators.python"
+      },
+      "depends_on_past": false,
+      "doc_md": null,
+      "downstream_task_ids": [
+        "mark_processed"
+      ],
+      "end_date": null,
+      "execution_timeout": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 300
+      },
+      "extra_links": [],
+      "is_mapped": false,
+      "operator_name": "@task",
+      "owner": "de2",
+      "params": {
+        "batch_id": {
+          "__class": "airflow.models.param.Param",
+          "description": null,
+          "schema": {
+            "pattern": "^[a-zA-Z0-9_-]{1,80}$",
+            "type": "string"
+          },
+          "value": "batch_001"
+        }
+      },
+      "pool": "default_pool",
+      "pool_slots": 1.0,
+      "priority_weight": 1.0,
+      "queue": "default",
+      "retries": 2.0,
+      "retry_delay": {
+        "__type": "TimeDelta",
+        "days": 0,
+        "microseconds": 0,
+        "seconds": 10
+      },
+      "retry_exponential_backoff": false,
+      "start_date": "2026-01-01T00:00:00+00:00",
+      "task_display_name": "validate_warehouse",
+      "task_id": "validate_warehouse",
+      "template_fields": [
+        "templates_dict",
+        "op_args",
+        "op_kwargs"
+      ],
+      "trigger_rule": "all_success",
+      "ui_color": "#ffefeb",
+      "ui_fgcolor": "#000",
+      "wait_for_downstream": false,
+      "weight_rule": "downstream"
+    }
+  ],
+  "total_entries": 7
+}

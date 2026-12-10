@@ -1,0 +1,346 @@
+{
+  "batches": [
+    {
+      "batch_id": "batch_001",
+      "sha256": "e9b9244e0803af1af030e43d8c9948db7999d032540c3ed17d5d70bac349b82d",
+      "row_count": 3,
+      "status": "processed"
+    },
+    {
+      "batch_id": "batch_002",
+      "sha256": "8c14cb42d960570cb090a304a1f9dfad72a60732582765770a183616b09215b2",
+      "row_count": 4,
+      "status": "processed"
+    },
+    {
+      "batch_id": "batch_bad",
+      "sha256": "a9d63d20fb81d9ff72842ec8f1d44a0565f4405c2f74eddd60c26b1011ea6419",
+      "row_count": 2,
+      "status": "raw"
+    }
+  ],
+  "raw": [
+    {
+      "batch_id": "batch_001",
+      "row_number": 1,
+      "payload": {
+        "name": "  Mechanical keyboard  ",
+        "price": "5000.00",
+        "category": "ELECTRONICS",
+        "event_at": "2026-01-01T09:00:00Z",
+        "event_id": "e001",
+        "operation": "upsert",
+        "product_id": 101
+      }
+    },
+    {
+      "batch_id": "batch_001",
+      "row_number": 2,
+      "payload": {
+        "name": "Desk lamp",
+        "price": "2000.00",
+        "category": "home",
+        "event_at": "2026-01-01T09:00:00Z",
+        "event_id": "e002",
+        "operation": "upsert",
+        "product_id": 102
+      }
+    },
+    {
+      "batch_id": "batch_001",
+      "row_number": 3,
+      "payload": {
+        "name": "Notebook",
+        "price": "300.00",
+        "category": "stationery",
+        "event_at": "2026-01-01T09:00:00Z",
+        "event_id": "e003",
+        "operation": "upsert",
+        "product_id": 103
+      }
+    },
+    {
+      "batch_id": "batch_002",
+      "row_number": 1,
+      "payload": {
+        "name": "Mechanical keyboard",
+        "price": "4500.00",
+        "category": "electronics",
+        "event_at": "2026-01-03T10:00:00Z",
+        "event_id": "e004",
+        "operation": "upsert",
+        "product_id": 101
+      }
+    },
+    {
+      "batch_id": "batch_002",
+      "row_number": 2,
+      "payload": {
+        "name": "Pen",
+        "price": "100.00",
+        "category": "stationery",
+        "event_at": "2026-01-03T10:00:00Z",
+        "event_id": "e005",
+        "operation": "upsert",
+        "product_id": 104
+      }
+    },
+    {
+      "batch_id": "batch_002",
+      "row_number": 3,
+      "payload": {
+        "name": "Mechanical keyboard",
+        "price": "4700.00",
+        "category": "electronics",
+        "event_at": "2026-01-02T10:00:00Z",
+        "event_id": "e006",
+        "operation": "upsert",
+        "product_id": 101
+      }
+    },
+    {
+      "batch_id": "batch_002",
+      "row_number": 4,
+      "payload": {
+        "name": "Desk lamp",
+        "price": "2000.00",
+        "category": "home",
+        "event_at": "2026-01-03T11:00:00Z",
+        "event_id": "e007",
+        "operation": "delete",
+        "product_id": 102
+      }
+    },
+    {
+      "batch_id": "batch_bad",
+      "row_number": 1,
+      "payload": {
+        "name": null,
+        "price": "-10.00",
+        "category": "unknown",
+        "event_at": "2026-01-04T09:00:00Z",
+        "event_id": "bad001",
+        "operation": "upsert",
+        "product_id": 105
+      }
+    },
+    {
+      "batch_id": "batch_bad",
+      "row_number": 2,
+      "payload": {
+        "name": "Invalid duplicate",
+        "price": "100.00",
+        "category": "home",
+        "event_at": "2026-01-04T10:00:00Z",
+        "event_id": "bad001",
+        "operation": "upsert",
+        "product_id": 106
+      }
+    }
+  ],
+  "events": [
+    {
+      "event_id": "e001",
+      "product_id": 101,
+      "event_at": "2026-01-01 09:00:00+00:00",
+      "operation": "upsert",
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "5000.00",
+      "batch_id": "batch_001"
+    },
+    {
+      "event_id": "e002",
+      "product_id": 102,
+      "event_at": "2026-01-01 09:00:00+00:00",
+      "operation": "upsert",
+      "name": "Desk lamp",
+      "category": "home",
+      "price": "2000.00",
+      "batch_id": "batch_001"
+    },
+    {
+      "event_id": "e003",
+      "product_id": 103,
+      "event_at": "2026-01-01 09:00:00+00:00",
+      "operation": "upsert",
+      "name": "Notebook",
+      "category": "stationery",
+      "price": "300.00",
+      "batch_id": "batch_001"
+    },
+    {
+      "event_id": "e004",
+      "product_id": 101,
+      "event_at": "2026-01-03 10:00:00+00:00",
+      "operation": "upsert",
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "4500.00",
+      "batch_id": "batch_002"
+    },
+    {
+      "event_id": "e005",
+      "product_id": 104,
+      "event_at": "2026-01-03 10:00:00+00:00",
+      "operation": "upsert",
+      "name": "Pen",
+      "category": "stationery",
+      "price": "100.00",
+      "batch_id": "batch_002"
+    },
+    {
+      "event_id": "e006",
+      "product_id": 101,
+      "event_at": "2026-01-02 10:00:00+00:00",
+      "operation": "upsert",
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "4700.00",
+      "batch_id": "batch_002"
+    },
+    {
+      "event_id": "e007",
+      "product_id": 102,
+      "event_at": "2026-01-03 11:00:00+00:00",
+      "operation": "delete",
+      "name": "Desk lamp",
+      "category": "home",
+      "price": "2000.00",
+      "batch_id": "batch_002"
+    }
+  ],
+  "history": [
+    {
+      "product_id": 101,
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "valid_to": "2026-01-02 10:00:00+00:00",
+      "is_current": false,
+      "is_deleted": false,
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "5000.00",
+      "source_event_id": "e001"
+    },
+    {
+      "product_id": 101,
+      "valid_from": "2026-01-02 10:00:00+00:00",
+      "valid_to": "2026-01-03 10:00:00+00:00",
+      "is_current": false,
+      "is_deleted": false,
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "4700.00",
+      "source_event_id": "e006"
+    },
+    {
+      "product_id": 101,
+      "valid_from": "2026-01-03 10:00:00+00:00",
+      "valid_to": null,
+      "is_current": true,
+      "is_deleted": false,
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "4500.00",
+      "source_event_id": "e004"
+    },
+    {
+      "product_id": 102,
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "valid_to": "2026-01-03 11:00:00+00:00",
+      "is_current": false,
+      "is_deleted": false,
+      "name": "Desk lamp",
+      "category": "home",
+      "price": "2000.00",
+      "source_event_id": "e002"
+    },
+    {
+      "product_id": 102,
+      "valid_from": "2026-01-03 11:00:00+00:00",
+      "valid_to": null,
+      "is_current": true,
+      "is_deleted": true,
+      "name": "Desk lamp",
+      "category": "home",
+      "price": "2000.00",
+      "source_event_id": "e007"
+    },
+    {
+      "product_id": 103,
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "valid_to": null,
+      "is_current": true,
+      "is_deleted": false,
+      "name": "Notebook",
+      "category": "stationery",
+      "price": "300.00",
+      "source_event_id": "e003"
+    },
+    {
+      "product_id": 104,
+      "valid_from": "2026-01-03 10:00:00+00:00",
+      "valid_to": null,
+      "is_current": true,
+      "is_deleted": false,
+      "name": "Pen",
+      "category": "stationery",
+      "price": "100.00",
+      "source_event_id": "e005"
+    }
+  ],
+  "current": [
+    {
+      "product_id": 101,
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "4500.00",
+      "valid_from": "2026-01-03 10:00:00+00:00",
+      "source_event_id": "e004"
+    },
+    {
+      "product_id": 103,
+      "name": "Notebook",
+      "category": "stationery",
+      "price": "300.00",
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "source_event_id": "e003"
+    },
+    {
+      "product_id": 104,
+      "name": "Pen",
+      "category": "stationery",
+      "price": "100.00",
+      "valid_from": "2026-01-03 10:00:00+00:00",
+      "source_event_id": "e005"
+    }
+  ],
+  "event_uniqueness": {
+    "rows": 7,
+    "unique_keys": 7
+  },
+  "checks": {
+    "duplicate_event_id": 0,
+    "required_fields": 0,
+    "price_range": 0,
+    "allowed_category": 0,
+    "exactly_one_current_version": 0,
+    "scd2_overlaps": 0,
+    "scd2_invalid_intervals": 0,
+    "current_matches_latest_event": 0
+  },
+  "counts": {
+    "batches": 3,
+    "raw": 9,
+    "events": 7,
+    "history": 7,
+    "current": 3
+  },
+  "fingerprints": {
+    "batches": "501586c239658999a3934fc873c8d06b48a62979e3c35eb3596892bd49f3f91d",
+    "raw": "4749328e4c1dafcdbd5310a5984753ba1fe34a7ec93b204cd375f85eefde3916",
+    "events": "bf6d298766dd196d50a96af05199177aa99b203c7a305974ceacdb235e436240",
+    "history": "47fa66e37abcb9d8ddcd8cdcd44fcb2d3c1827950b2cf6845ecf8d40a6724e20",
+    "current": "f9b1e337c3fc03557a572f5d1cf59795b24711b5275565c14ddbf5b2fedfaec5"
+  }
+}

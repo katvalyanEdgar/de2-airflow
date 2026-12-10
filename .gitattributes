@@ -1,0 +1,4 @@
+# Preserve input bytes (and SHA-256) across Windows/Linux checkouts.
+* text=auto eol=lf
+# Preserve raw Airflow/dbt log output, including trailing spaces.
+evidence/**/*.log -whitespace

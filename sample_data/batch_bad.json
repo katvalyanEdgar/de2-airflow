@@ -1,0 +1,4 @@
+[
+  {"event_id": "bad001", "product_id": 105, "event_at": "2026-01-04T09:00:00Z", "operation": "upsert", "name": null, "category": "unknown", "price": "-10.00"},
+  {"event_id": "bad001", "product_id": 106, "event_at": "2026-01-04T10:00:00Z", "operation": "upsert", "name": "Invalid duplicate", "category": "home", "price": "100.00"}
+]

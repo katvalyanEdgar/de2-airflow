@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+logs/
+dbt/target/
+dbt/dbt_packages/
+.pytest_cache/
+*.egg-info/
+evidence/local/
+.idea/
+.DS_Store
+.local-backup/

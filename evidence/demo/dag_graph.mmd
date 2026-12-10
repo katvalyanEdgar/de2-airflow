@@ -1,0 +1,7 @@
+flowchart LR
+    dbt_build --> update_scd2
+    ingest_raw --> validate_raw
+    init_storage --> ingest_raw
+    update_scd2 --> validate_warehouse
+    validate_raw --> dbt_build
+    validate_warehouse --> mark_processed

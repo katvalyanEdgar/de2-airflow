@@ -1,0 +1,18 @@
+{
+  "conf": {
+    "batch_id": "batch_002"
+  },
+  "dag_id": "de2_product_pipeline",
+  "dag_run_id": "demo_20261210T134349285005_02_increment",
+  "data_interval_end": "2026-12-10T13:44:03.319798+00:00",
+  "data_interval_start": "2026-12-10T13:44:03.319798+00:00",
+  "end_date": "2026-12-10T13:44:14.566290+00:00",
+  "execution_date": "2026-12-10T13:44:03.319798+00:00",
+  "external_trigger": true,
+  "last_scheduling_decision": "2026-12-10T13:44:14.564793+00:00",
+  "logical_date": "2026-12-10T13:44:03.319798+00:00",
+  "note": null,
+  "run_type": "manual",
+  "start_date": "2026-12-10T13:44:03.586034+00:00",
+  "state": "success"
+}

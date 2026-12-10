@@ -1,0 +1,5 @@
+[
+  {"event_id": "e001", "product_id": 101, "event_at": "2026-01-01T09:00:00Z", "operation": "upsert", "name": "  Mechanical keyboard  ", "category": "ELECTRONICS", "price": "5000.00"},
+  {"event_id": "e002", "product_id": 102, "event_at": "2026-01-01T09:00:00Z", "operation": "upsert", "name": "Desk lamp", "category": "home", "price": "2000.00"},
+  {"event_id": "e003", "product_id": 103, "event_at": "2026-01-01T09:00:00Z", "operation": "upsert", "name": "Notebook", "category": "stationery", "price": "300.00"}
+]

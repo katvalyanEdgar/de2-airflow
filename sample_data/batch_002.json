@@ -1,0 +1,6 @@
+[
+  {"event_id": "e004", "product_id": 101, "event_at": "2026-01-03T10:00:00Z", "operation": "upsert", "name": "Mechanical keyboard", "category": "electronics", "price": "4500.00"},
+  {"event_id": "e005", "product_id": 104, "event_at": "2026-01-03T10:00:00Z", "operation": "upsert", "name": "Pen", "category": "stationery", "price": "100.00"},
+  {"event_id": "e006", "product_id": 101, "event_at": "2026-01-02T10:00:00Z", "operation": "upsert", "name": "Mechanical keyboard", "category": "electronics", "price": "4700.00"},
+  {"event_id": "e007", "product_id": 102, "event_at": "2026-01-03T11:00:00Z", "operation": "delete", "name": "Desk lamp", "category": "home", "price": "2000.00"}
+]

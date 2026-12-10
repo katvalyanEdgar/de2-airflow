@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: product_events
+        description: Immutable source rows; one row per batch_id and row_number.

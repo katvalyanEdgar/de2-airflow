@@ -1,0 +1,60 @@
+{
+  "checked_at": "2026-12-10T13:53:15.417921+00:00",
+  "unit_tests": {
+    "command": [
+      "docker",
+      "compose",
+      "exec",
+      "-T",
+      "airflow-scheduler",
+      "python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/opt/airflow/de2/tests",
+      "-v"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_ambiguous_business_time_is_rejected (test_contract.SourceContractTests.test_ambiguous_business_time_is_rejected) ... ok\ntest_bad_sample_reports_multiple_independent_rules (test_contract.SourceContractTests.test_bad_sample_reports_multiple_independent_rules) ... ok\ntest_batch_id_cannot_escape_source_directory_or_sql_literal (test_contract.SourceContractTests.test_batch_id_cannot_escape_source_directory_or_sql_literal) ... ok\ntest_normalization_matches_postgres_btrim (test_contract.SourceContractTests.test_normalization_matches_postgres_btrim) ... ok\ntest_price_cannot_be_rounded_silently (test_contract.SourceContractTests.test_price_cannot_be_rounded_silently) ... ok\ntest_source_order_does_not_exclude_late_events (test_contract.SourceContractTests.test_source_order_does_not_exclude_late_events) ... ok\ntest_timezone_is_required (test_contract.SourceContractTests.test_timezone_is_required) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.022s\n\nOK\n"
+  },
+  "dag_imports": {
+    "command": [
+      "docker",
+      "compose",
+      "exec",
+      "-T",
+      "airflow-scheduler",
+      "airflow",
+      "dags",
+      "list-import-errors",
+      "-o",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout": "[]\n",
+    "stderr": "/home/airflow/.local/lib/python3.11/site-packages/airflow/metrics/base_stats_logger.py:22 RemovedInAirflow3Warning: Timer and timing metrics publish in seconds were deprecated. It is enabled by default from Airflow 3 onwards. Enable timer_unit_consistency to publish all the timer and timing metrics in milliseconds.\n/home/airflow/.local/lib/python3.11/site-packages/airflow/triggers/base.py:27 RemovedInAirflow3Warning: Timer and timing metrics publish in seconds were deprecated. It is enabled by default from Airflow 3 onwards. Enable timer_unit_consistency to publish all the timer and timing metrics in milliseconds.\n"
+  },
+  "compose_config": {
+    "command": [
+      "docker",
+      "compose",
+      "config",
+      "--quiet"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "locked_image_build": {
+    "command": [
+      "docker",
+      "compose",
+      "build"
+    ],
+    "exit_code": 0,
+    "image_id": "sha256:8967527e725bea379ab641682d03a71b599408bc234bab598ca70aca89e18339"
+  },
+  "dependency_lock_matches_running_container": true
+}

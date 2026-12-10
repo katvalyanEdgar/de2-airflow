@@ -1,0 +1,10 @@
+.env
+.git
+__pycache__
+**/__pycache__
+logs
+evidence
+.venv
+dbt/target
+dbt/logs
+.local-backup

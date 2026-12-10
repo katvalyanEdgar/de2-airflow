@@ -1,0 +1,172 @@
+{
+  "batches": [
+    {
+      "batch_id": "batch_001",
+      "sha256": "e9b9244e0803af1af030e43d8c9948db7999d032540c3ed17d5d70bac349b82d",
+      "row_count": 3,
+      "status": "processed"
+    }
+  ],
+  "raw": [
+    {
+      "batch_id": "batch_001",
+      "row_number": 1,
+      "payload": {
+        "name": "  Mechanical keyboard  ",
+        "price": "5000.00",
+        "category": "ELECTRONICS",
+        "event_at": "2026-01-01T09:00:00Z",
+        "event_id": "e001",
+        "operation": "upsert",
+        "product_id": 101
+      }
+    },
+    {
+      "batch_id": "batch_001",
+      "row_number": 2,
+      "payload": {
+        "name": "Desk lamp",
+        "price": "2000.00",
+        "category": "home",
+        "event_at": "2026-01-01T09:00:00Z",
+        "event_id": "e002",
+        "operation": "upsert",
+        "product_id": 102
+      }
+    },
+    {
+      "batch_id": "batch_001",
+      "row_number": 3,
+      "payload": {
+        "name": "Notebook",
+        "price": "300.00",
+        "category": "stationery",
+        "event_at": "2026-01-01T09:00:00Z",
+        "event_id": "e003",
+        "operation": "upsert",
+        "product_id": 103
+      }
+    }
+  ],
+  "events": [
+    {
+      "event_id": "e001",
+      "product_id": 101,
+      "event_at": "2026-01-01 09:00:00+00:00",
+      "operation": "upsert",
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "5000.00",
+      "batch_id": "batch_001"
+    },
+    {
+      "event_id": "e002",
+      "product_id": 102,
+      "event_at": "2026-01-01 09:00:00+00:00",
+      "operation": "upsert",
+      "name": "Desk lamp",
+      "category": "home",
+      "price": "2000.00",
+      "batch_id": "batch_001"
+    },
+    {
+      "event_id": "e003",
+      "product_id": 103,
+      "event_at": "2026-01-01 09:00:00+00:00",
+      "operation": "upsert",
+      "name": "Notebook",
+      "category": "stationery",
+      "price": "300.00",
+      "batch_id": "batch_001"
+    }
+  ],
+  "history": [
+    {
+      "product_id": 101,
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "valid_to": null,
+      "is_current": true,
+      "is_deleted": false,
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "5000.00",
+      "source_event_id": "e001"
+    },
+    {
+      "product_id": 102,
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "valid_to": null,
+      "is_current": true,
+      "is_deleted": false,
+      "name": "Desk lamp",
+      "category": "home",
+      "price": "2000.00",
+      "source_event_id": "e002"
+    },
+    {
+      "product_id": 103,
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "valid_to": null,
+      "is_current": true,
+      "is_deleted": false,
+      "name": "Notebook",
+      "category": "stationery",
+      "price": "300.00",
+      "source_event_id": "e003"
+    }
+  ],
+  "current": [
+    {
+      "product_id": 101,
+      "name": "Mechanical keyboard",
+      "category": "electronics",
+      "price": "5000.00",
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "source_event_id": "e001"
+    },
+    {
+      "product_id": 102,
+      "name": "Desk lamp",
+      "category": "home",
+      "price": "2000.00",
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "source_event_id": "e002"
+    },
+    {
+      "product_id": 103,
+      "name": "Notebook",
+      "category": "stationery",
+      "price": "300.00",
+      "valid_from": "2026-01-01 09:00:00+00:00",
+      "source_event_id": "e003"
+    }
+  ],
+  "event_uniqueness": {
+    "rows": 3,
+    "unique_keys": 3
+  },
+  "checks": {
+    "duplicate_event_id": 0,
+    "required_fields": 0,
+    "price_range": 0,
+    "allowed_category": 0,
+    "exactly_one_current_version": 0,
+    "scd2_overlaps": 0,
+    "scd2_invalid_intervals": 0,
+    "current_matches_latest_event": 0
+  },
+  "counts": {
+    "batches": 1,
+    "raw": 3,
+    "events": 3,
+    "history": 3,
+    "current": 3
+  },
+  "fingerprints": {
+    "batches": "0fa97ff833c551f05fe6a58c023cc7a54cd1a40536fcd91f4651bfc95da53508",
+    "raw": "3f4e5116807b51f28977904eafb8e593ff2f9d19b060e868f3f0db4894909ff1",
+    "events": "3d21ed339d87fe8a8729f0874332ce20e63b20d72d65401fb4c53f7360f92444",
+    "history": "1b003fa7fc87b414e0d0b6de5b5ea71da399e811823261050eaec758a8562ff2",
+    "current": "419cf807fc4204338cfc0c0475f42a0d28b08a352483a107d5d60383fd299030"
+  }
+}

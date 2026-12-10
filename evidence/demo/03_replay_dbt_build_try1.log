@@ -1,0 +1,59 @@
+297a1864c377
+ INFO - ::group::Log message source details
+*** Found local files:
+***   * /opt/airflow/logs/dag_id=de2_product_pipeline/run_id=demo_20261210T134349285005_03_replay/task_id=dbt_build/attempt=1.log
+ INFO - ::endgroup::
+[2026-12-10T13:44:22.022+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-12-10T13:44:22.040+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: de2_product_pipeline.dbt_build demo_20261210T134349285005_03_replay [queued]>
+[2026-12-10T13:44:22.046+0000] {taskinstance.py:2631} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: de2_product_pipeline.dbt_build demo_20261210T134349285005_03_replay [queued]>
+[2026-12-10T13:44:22.047+0000] {taskinstance.py:2884} INFO - Starting attempt 1 of 3
+[2026-12-10T13:44:22.056+0000] {taskinstance.py:2907} INFO - Executing <Task(_PythonDecoratedOperator): dbt_build> on 2026-12-10 13:44:17.724354+00:00
+[2026-12-10T13:44:22.062+0000] {standard_task_runner.py:72} INFO - Started process 431 to run task
+[2026-12-10T13:44:22.065+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'de2_product_pipeline', 'dbt_build', 'demo_20261210T134349285005_03_replay', '--job-id', '22', '--raw', '--subdir', 'DAGS_FOLDER/product_pipeline.py', '--cfg-path', '/tmp/tmp5ky51zt1']
+[2026-12-10T13:44:22.067+0000] {standard_task_runner.py:105} INFO - Job 22: Subtask dbt_build
+[2026-12-10T13:44:22.114+0000] {task_command.py:467} INFO - Running <TaskInstance: de2_product_pipeline.dbt_build demo_20261210T134349285005_03_replay [running]> on host 297a1864c377
+[2026-12-10T13:44:22.205+0000] {taskinstance.py:3157} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='de2' AIRFLOW_CTX_DAG_ID='de2_product_pipeline' AIRFLOW_CTX_TASK_ID='dbt_build' AIRFLOW_CTX_EXECUTION_DATE='2026-12-10T13:44:17.724354+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='demo_20261210T134349285005_03_replay'
+[2026-12-10T13:44:22.205+0000] {taskinstance.py:740} INFO - ::endgroup::
+13:44:23  Running with dbt=1.9.10
+13:44:23  Registered adapter: postgres=1.9.1
+13:44:23  Unable to do partial parsing because saved manifest not found. Starting full parse.
+13:44:24  Found 2 models, 10 data tests, 1 source, 478 macros
+13:44:24  
+13:44:24  Concurrency: 2 threads (target='dev')
+13:44:24  
+13:44:25  1 of 11 START sql incremental model ods.product_events ......................... [RUN]
+13:44:25  1 of 11 OK created sql incremental model ods.product_events .................... [INSERT 0 0 in 0.13s]
+13:44:25  2 of 11 START test accepted_values_product_events_category__electronics__home__stationery  [RUN]
+13:44:25  3 of 11 START test accepted_values_product_events_operation__upsert__delete .... [RUN]
+13:44:25  2 of 11 PASS accepted_values_product_events_category__electronics__home__stationery  [PASS in 0.04s]
+13:44:25  3 of 11 PASS accepted_values_product_events_operation__upsert__delete .......... [PASS in 0.04s]
+13:44:25  4 of 11 START test non_negative_price .......................................... [RUN]
+13:44:25  5 of 11 START test not_null_product_events_category ............................ [RUN]
+13:44:25  5 of 11 PASS not_null_product_events_category .................................. [PASS in 0.03s]
+13:44:25  4 of 11 PASS non_negative_price ................................................ [PASS in 0.03s]
+13:44:25  6 of 11 START test not_null_product_events_event_at ............................ [RUN]
+13:44:25  7 of 11 START test not_null_product_events_event_id ............................ [RUN]
+13:44:25  6 of 11 PASS not_null_product_events_event_at .................................. [PASS in 0.03s]
+13:44:25  7 of 11 PASS not_null_product_events_event_id .................................. [PASS in 0.03s]
+13:44:25  8 of 11 START test not_null_product_events_name ................................ [RUN]
+13:44:25  9 of 11 START test not_null_product_events_price ............................... [RUN]
+13:44:25  8 of 11 PASS not_null_product_events_name ...................................... [PASS in 0.03s]
+13:44:25  9 of 11 PASS not_null_product_events_price ..................................... [PASS in 0.03s]
+13:44:25  10 of 11 START test not_null_product_events_product_id ......................... [RUN]
+13:44:25  11 of 11 START test unique_product_events_event_id ............................. [RUN]
+13:44:25  10 of 11 PASS not_null_product_events_product_id ............................... [PASS in 0.03s]
+13:44:25  11 of 11 PASS unique_product_events_event_id ................................... [PASS in 0.03s]
+13:44:25  
+13:44:25  Finished running 1 incremental model, 10 data tests in 0 hours 0 minutes and 0.41 seconds (0.41s).
+13:44:25  
+13:44:25  Completed successfully
+13:44:25  
+13:44:25  Done. PASS=11 WARN=0 ERROR=0 SKIP=0 TOTAL=11
+[2026-12-10T13:44:25.643+0000] {pipeline.py:171} INFO - dbt build output:
+[2026-12-10T13:44:25.644+0000] {pipeline.py:175} INFO - dbt results: [{"node": "model.de2.product_events", "status": "success", "message": "INSERT 0 0"}, {"node": "test.de2.accepted_values_product_events_category__electronics__home__stationery.a1a0a5cd9e", "status": "pass", "message": null}, {"node": "test.de2.accepted_values_product_events_operation__upsert__delete.80104f3080", "status": "pass", "message": null}, {"node": "test.de2.not_null_product_events_category.dc2067db3c", "status": "pass", "message": null}, {"node": "test.de2.non_negative_price", "status": "pass", "message": null}, {"node": "test.de2.not_null_product_events_event_at.94d9f8de1c", "status": "pass", "message": null}, {"node": "test.de2.not_null_product_events_event_id.7bc6deba98", "status": "pass", "message": null}, {"node": "test.de2.not_null_product_events_name.8377820a3c", "status": "pass", "message": null}, {"node": "test.de2.not_null_product_events_price.6fb9ab592e", "status": "pass", "message": null}, {"node": "test.de2.not_null_product_events_product_id.a604553e89", "status": "pass", "message": null}, {"node": "test.de2.unique_product_events_event_id.9a97230942", "status": "pass", "message": null}]
+[2026-12-10T13:44:25.647+0000] {python.py:240} INFO - Done. Returned value was: batch_002
+[2026-12-10T13:44:25.667+0000] {taskinstance.py:349} INFO - ::group::Post task execution logs
+[2026-12-10T13:44:25.667+0000] {taskinstance.py:361} INFO - Marking task as SUCCESS. dag_id=de2_product_pipeline, task_id=dbt_build, run_id=demo_20261210T134349285005_03_replay, execution_date=20261210T134417, start_date=20261210T134422, end_date=20261210T134425
+[2026-12-10T13:44:25.728+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-12-10T13:44:25.749+0000] {taskinstance.py:3924} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-12-10T13:44:25.750+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
